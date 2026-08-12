@@ -1,0 +1,22 @@
+# Persönliche Konfiguration und Trainingsplan (aus den *.example.toml kopiert)
+config.toml
+plan.toml
+
+# Lokaler Datencache und gebautes Dashboard
+data/
+out/
+dashboard.html
+
+# Garmin-Tokens landen in ~/.garminconnect, nie im Repo — Sicherheitsnetz:
+.garminconnect/
+*.garth
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+dist/
+build/

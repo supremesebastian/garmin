@@ -1,0 +1,449 @@
+# 8-Wochen-Plan bis zum Wettkampf — die eine Datei, die du bearbeitest.
+#
+# Kopieren nach plan.toml. Jede Einheit ist ein [[session]]-Block mit einem
+# Datum. Was du hier änderst, taucht sofort im Plan-Tab auf und wird gegen
+# das abgeglichen, was du tatsächlich gelaufen bist.
+#
+# type: rest | recovery | easy | long | tempo | intervals | race | cross
+# distance_m       Gesamtdistanz der Einheit in Metern (zählt ins Wochenvolumen)
+# pace_s_per_km    Zieltempo in Sekunden pro Kilometer (360 = 6:00/km)
+# warmup_m / cooldown_m       Ein- und Auslaufen in Metern
+# steady_m / steady_pace_s_per_km   Zusammenhängender Tempoabschnitt
+# reps / rep_distance_m / rep_pace_s_per_km / recovery_s   Intervalle
+# note             Freitext, erscheint im Dashboard unter der Einheit
+
+[plan]
+start_date = "2026-08-17"
+name = "8 Wochen bis zum Herbstmarathon"
+
+# --------------------------------------------------------------------
+# Woche 1 — Grundlage · ab 2026-08-17 · geplant 61 km
+# --------------------------------------------------------------------
+
+[[week]]
+number = 1
+focus = "Grundlage"
+target_distance_m = 61000
+
+[[session]]
+date = "2026-08-17"
+type = "rest"
+
+[[session]]
+date = "2026-08-18"
+type = "easy"
+distance_m = 10000
+pace_s_per_km = 360
+note = "Locker plus 4x20 s Steigerungen zum Schluss."
+
+[[session]]
+date = "2026-08-19"
+type = "intervals"
+distance_m = 13000
+warmup_m = 3000
+reps = 5
+rep_distance_m = 1000
+rep_pace_s_per_km = 260
+recovery_s = 120
+cooldown_m = 2000
+note = "Erster Reiz, bewusst kontrolliert."
+
+[[session]]
+date = "2026-08-20"
+type = "easy"
+distance_m = 8000
+pace_s_per_km = 360
+
+[[session]]
+date = "2026-08-21"
+type = "rest"
+
+[[session]]
+date = "2026-08-22"
+type = "easy"
+distance_m = 8000
+pace_s_per_km = 360
+
+[[session]]
+date = "2026-08-23"
+type = "long"
+distance_m = 22000
+pace_s_per_km = 345
+note = "Gleichmäßig, komplett im Gesprächstempo."
+
+# --------------------------------------------------------------------
+# Woche 2 — Umfang · ab 2026-08-24 · geplant 68 km
+# --------------------------------------------------------------------
+
+[[week]]
+number = 2
+focus = "Umfang"
+target_distance_m = 68000
+
+[[session]]
+date = "2026-08-24"
+type = "rest"
+
+[[session]]
+date = "2026-08-25"
+type = "easy"
+distance_m = 10000
+pace_s_per_km = 360
+note = "Locker plus 6x20 s Steigerungen."
+
+[[session]]
+date = "2026-08-26"
+type = "tempo"
+distance_m = 14000
+warmup_m = 3000
+steady_m = 8000
+steady_pace_s_per_km = 280
+cooldown_m = 3000
+note = "Schwellenlauf am Stück."
+
+[[session]]
+date = "2026-08-27"
+type = "easy"
+distance_m = 10000
+pace_s_per_km = 360
+
+[[session]]
+date = "2026-08-28"
+type = "rest"
+
+[[session]]
+date = "2026-08-29"
+type = "easy"
+distance_m = 8000
+pace_s_per_km = 360
+
+[[session]]
+date = "2026-08-30"
+type = "long"
+distance_m = 26000
+pace_s_per_km = 345
+
+# --------------------------------------------------------------------
+# Woche 3 — Umfang + Intensität · ab 2026-08-31 · geplant 80 km
+# --------------------------------------------------------------------
+
+[[week]]
+number = 3
+focus = "Umfang + Intensität"
+target_distance_m = 80000
+
+[[session]]
+date = "2026-08-31"
+type = "rest"
+
+[[session]]
+date = "2026-09-01"
+type = "easy"
+distance_m = 11000
+pace_s_per_km = 360
+note = "Locker plus 6x20 s Steigerungen."
+
+[[session]]
+date = "2026-09-02"
+type = "intervals"
+distance_m = 16000
+warmup_m = 3000
+reps = 6
+rep_distance_m = 1200
+rep_pace_s_per_km = 260
+recovery_s = 150
+cooldown_m = 3000
+
+[[session]]
+date = "2026-09-03"
+type = "easy"
+distance_m = 10000
+pace_s_per_km = 360
+
+[[session]]
+date = "2026-09-04"
+type = "recovery"
+distance_m = 6000
+pace_s_per_km = 390
+note = "Ganz locker, nur Durchblutung."
+
+[[session]]
+date = "2026-09-05"
+type = "easy"
+distance_m = 9000
+pace_s_per_km = 360
+
+[[session]]
+date = "2026-09-06"
+type = "long"
+distance_m = 28000
+pace_s_per_km = 345
+note = "Letzte 6 km im Marathontempo auslaufen."
+
+# --------------------------------------------------------------------
+# Woche 4 — Entlastung · ab 2026-09-07 · geplant 58 km
+# --------------------------------------------------------------------
+
+[[week]]
+number = 4
+focus = "Entlastung"
+target_distance_m = 58000
+
+[[session]]
+date = "2026-09-07"
+type = "rest"
+
+[[session]]
+date = "2026-09-08"
+type = "easy"
+distance_m = 9000
+pace_s_per_km = 360
+
+[[session]]
+date = "2026-09-09"
+type = "tempo"
+distance_m = 13000
+warmup_m = 3000
+steady_m = 6000
+steady_pace_s_per_km = 280
+cooldown_m = 4000
+note = "Entlastungswoche: Reiz halten, Umfang runter."
+
+[[session]]
+date = "2026-09-10"
+type = "easy"
+distance_m = 8000
+pace_s_per_km = 360
+
+[[session]]
+date = "2026-09-11"
+type = "rest"
+
+[[session]]
+date = "2026-09-12"
+type = "easy"
+distance_m = 8000
+pace_s_per_km = 360
+
+[[session]]
+date = "2026-09-13"
+type = "long"
+distance_m = 20000
+pace_s_per_km = 345
+note = "Kurzer Long Run, Beine sollen sich erholen."
+
+# --------------------------------------------------------------------
+# Woche 5 — Schlüsselwoche · ab 2026-09-14 · geplant 85 km
+# --------------------------------------------------------------------
+
+[[week]]
+number = 5
+focus = "Schlüsselwoche"
+target_distance_m = 85000
+
+[[session]]
+date = "2026-09-14"
+type = "rest"
+
+[[session]]
+date = "2026-09-15"
+type = "easy"
+distance_m = 11000
+pace_s_per_km = 360
+note = "Locker plus 6x20 s Steigerungen."
+
+[[session]]
+date = "2026-09-16"
+type = "intervals"
+distance_m = 17000
+warmup_m = 3000
+reps = 5
+rep_distance_m = 1600
+rep_pace_s_per_km = 280
+recovery_s = 180
+cooldown_m = 3000
+note = "Lange Intervalle an der Schwelle."
+
+[[session]]
+date = "2026-09-17"
+type = "easy"
+distance_m = 11000
+pace_s_per_km = 360
+
+[[session]]
+date = "2026-09-18"
+type = "recovery"
+distance_m = 6000
+pace_s_per_km = 390
+
+[[session]]
+date = "2026-09-19"
+type = "easy"
+distance_m = 10000
+pace_s_per_km = 360
+
+[[session]]
+date = "2026-09-20"
+type = "long"
+distance_m = 30000
+pace_s_per_km = 345
+note = "Schlüsseleinheit: 10 km davon im Marathontempo."
+
+# --------------------------------------------------------------------
+# Woche 6 — Höchster Umfang · ab 2026-09-21 · geplant 89 km
+# --------------------------------------------------------------------
+
+[[week]]
+number = 6
+focus = "Höchster Umfang"
+target_distance_m = 89000
+
+[[session]]
+date = "2026-09-21"
+type = "rest"
+
+[[session]]
+date = "2026-09-22"
+type = "easy"
+distance_m = 12000
+pace_s_per_km = 360
+
+[[session]]
+date = "2026-09-23"
+type = "tempo"
+distance_m = 18000
+warmup_m = 3000
+steady_m = 12000
+steady_pace_s_per_km = 300
+cooldown_m = 3000
+note = "Marathontempo-Block, Verpflegung wie im Rennen testen."
+
+[[session]]
+date = "2026-09-24"
+type = "easy"
+distance_m = 11000
+pace_s_per_km = 360
+
+[[session]]
+date = "2026-09-25"
+type = "recovery"
+distance_m = 6000
+pace_s_per_km = 390
+
+[[session]]
+date = "2026-09-26"
+type = "easy"
+distance_m = 10000
+pace_s_per_km = 360
+
+[[session]]
+date = "2026-09-27"
+type = "long"
+distance_m = 32000
+pace_s_per_km = 345
+note = "Längster Lauf des Blocks. Danach geht es nur noch runter."
+
+# --------------------------------------------------------------------
+# Woche 7 — Taper · ab 2026-09-28 · geplant 63 km
+# --------------------------------------------------------------------
+
+[[week]]
+number = 7
+focus = "Taper"
+target_distance_m = 63000
+
+[[session]]
+date = "2026-09-28"
+type = "rest"
+
+[[session]]
+date = "2026-09-29"
+type = "easy"
+distance_m = 10000
+pace_s_per_km = 360
+
+[[session]]
+date = "2026-09-30"
+type = "tempo"
+distance_m = 14000
+warmup_m = 3000
+steady_m = 8000
+steady_pace_s_per_km = 300
+cooldown_m = 3000
+note = "Taper beginnt: Intensität bleibt, Umfang sinkt."
+
+[[session]]
+date = "2026-10-01"
+type = "easy"
+distance_m = 9000
+pace_s_per_km = 360
+
+[[session]]
+date = "2026-10-02"
+type = "rest"
+
+[[session]]
+date = "2026-10-03"
+type = "easy"
+distance_m = 8000
+pace_s_per_km = 360
+
+[[session]]
+date = "2026-10-04"
+type = "long"
+distance_m = 22000
+pace_s_per_km = 345
+
+# --------------------------------------------------------------------
+# Woche 8 — Rennwoche · ab 2026-10-05 · geplant 69 km
+# --------------------------------------------------------------------
+
+[[week]]
+number = 8
+focus = "Rennwoche"
+target_distance_m = 69195
+
+[[session]]
+date = "2026-10-05"
+type = "rest"
+
+[[session]]
+date = "2026-10-06"
+type = "easy"
+distance_m = 8000
+pace_s_per_km = 360
+note = "Locker plus 4x20 s Steigerungen, Beine wachhalten."
+
+[[session]]
+date = "2026-10-07"
+type = "tempo"
+distance_m = 9000
+warmup_m = 2000
+steady_m = 4000
+steady_pace_s_per_km = 300
+cooldown_m = 3000
+note = "Letzter kurzer Reiz im Renntempo."
+
+[[session]]
+date = "2026-10-08"
+type = "easy"
+distance_m = 6000
+pace_s_per_km = 360
+
+[[session]]
+date = "2026-10-09"
+type = "rest"
+
+[[session]]
+date = "2026-10-10"
+type = "easy"
+distance_m = 4000
+pace_s_per_km = 360
+note = "Kurz ausschütteln, 3x20 s Steigerungen."
+
+[[session]]
+date = "2026-10-11"
+type = "race"
+distance_m = 42195
+pace_s_per_km = 300
+note = "Renntag. Erste 5 km 10 s/km langsamer als Zielpace."

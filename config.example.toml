@@ -1,0 +1,83 @@
+# gdash-Konfiguration.
+# Kopieren nach config.toml und anpassen. Enthält bewusst keine Zugangsdaten —
+# die Anmeldung läuft ausschließlich über die zwischengespeicherten OAuth-Tokens
+# in ~/.garminconnect.
+
+[athlete]
+# Anzeigename oben auf der Seite. Leer lassen, um den Namen aus Garmin zu ziehen.
+name = ""
+
+# Maximale Herzfrequenz und Schwellen-HF (LTHR). Beides steht in Garmin Connect
+# unter Benutzereinstellungen → Herzfrequenz. Wenn du sie nicht kennst: leer
+# lassen, dann schätzt gdash die Schwelle aus den Zonen deiner Aktivitäten.
+max_hr = 190
+threshold_hr = 168
+
+# Ruhepuls-Referenz für die TRIMP-Ersatzrechnung, falls Garmin für eine
+# Aktivität keine Trainingsbelastung liefert.
+resting_hr = 48
+
+[race]
+# Wettkampf, auf den hin geplant wird.
+name = "Herbstmarathon"
+date = "2026-10-11"
+distance_m = 42195
+# Zielzeit in Sekunden (3:30:00 = 12600). 0 = keine Zielzeit anzeigen.
+goal_time_s = 12600
+
+[units]
+# "km" oder "mi". Das ist nur der Startwert — im Dashboard schaltet ein
+# Umschalter oben rechts die ganze Seite live um.
+default = "km"
+
+[effort]
+# Ein Lauf wird nach dem Zeitanteil oberhalb der Schwellen-HF eingestuft.
+# Anteil < easy_max                 → Easy
+# easy_max .. hard_min              → Moderate
+# Anteil > hard_min                 → Hard
+easy_max_ratio = 0.05
+hard_min_ratio = 0.25
+
+# Zielverteilung des Volumens (Polarisiert: ~80 % locker).
+target_easy_share = 0.80
+
+[load]
+# Zeitkonstanten der exponentiell gewichteten Mittel.
+# Fitness (CTL) = 42 Tage, Fatigue (ATL) = 7 Tage, Form (TSB) = CTL − ATL.
+fitness_days = 42
+fatigue_days = 7
+
+[analysis]
+# Ab dieser Dauer gilt ein Lauf als Long Run (für das Decoupling-Diagramm).
+long_run_min_s = 4200
+# Aerobes Decoupling oberhalb dieses Prozentwerts gilt als Warnsignal.
+decoupling_warn_pct = 5.0
+# Zeitfenster der Charts.
+history_weeks = 12
+# Zeitfenster der Läufe-Tabelle in Tagen.
+runs_window_days = 28
+
+[paths]
+# Relativ zum Projektverzeichnis, wenn nicht absolut.
+data_dir = "data"
+output = "out/dashboard.html"
+plan = "plan.toml"
+
+[fetch]
+# Wie weit zurück beim ersten Lauf Daten geholt werden.
+backfill_days = 120
+# Tageswerte (Schlaf/HRV/RHR/VO2max) werden pro Tag einmal geholt und
+# danach aus dem Cache gelesen. Die letzten N Tage werden immer neu geholt,
+# weil Garmin sie noch nachträglich korrigiert.
+refetch_recent_days = 3
+
+[watch]
+# Intervall des Hintergrundjobs in Sekunden.
+interval_s = 600
+
+[mcp]
+# "stdio" für Claude Desktop / Claude Code, "http" für einen offenen Port.
+transport = "stdio"
+host = "127.0.0.1"
+port = 8765
+path = "/mcp"

@@ -1,0 +1,32 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "gdash"
+version = "0.1.0"
+description = "Privates Garmin-Trainingsdashboard: eine HTML-Datei, ein Watcher, ein MCP-Server."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+dependencies = [
+    "garminconnect>=0.2.25",
+    "tomli>=2.0; python_version < '3.11'",
+]
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.9"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+gdash-build = "gdash.build:main"
+gdash-watch = "gdash.watch:main"
+gdash-mcp = "gdash.mcp_server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/gdash"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
